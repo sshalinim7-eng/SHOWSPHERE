@@ -17,7 +17,7 @@ WORKDIR /app
 
 # Install GCC because Java runs the C program at runtime
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends gcc \
+    && apt-get install -y --no-install-recommends gcc libc6-dev \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=build /app/target/*.jar app.jar
