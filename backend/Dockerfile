@@ -5,7 +5,7 @@ WORKDIR /app
 
 COPY backend/pom.xml pom.xml
 COPY backend/src src
-
+COPY frontend /frontend
 RUN mvn clean package -DskipTests
 
 FROM eclipse-temurin:21-jre
