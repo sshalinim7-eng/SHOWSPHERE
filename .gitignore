@@ -1,0 +1,29 @@
+# Java build files
+backend/target/
+
+# SQLite database
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Compiled C executable
+c-module/*.exe
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+backend/target/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+c-module/*.exe
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
